@@ -16,7 +16,9 @@ The server needs Linux 5.15 or newer, x86_64 or ARM64, systemd and root. A VPS m
 |---|---|
 | `vigia-x86_64`, `vigia-aarch64` | The agent for each processor |
 | `SHA256SUMS` | SHA-256 of the other files |
-| `vigia.bpf.c` | Source of the eBPF part |
+| `LICENSE` | Terms of the agent, which is proprietary |
+| `vigia.bpf.c`, `vigia.bpf.c-COPYING` | Source of the eBPF part and its license, GPL-2.0 |
+| `THIRD-PARTY-LICENSES.txt` | Notices of the libraries in the agent |
 
 To check a download by hand, in the folder that has it:
 
